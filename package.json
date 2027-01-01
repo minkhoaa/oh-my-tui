@@ -65,6 +65,6 @@
     "typescript": "^7.0.2"
   },
   "dependencies": {
-    "chafa-wasm": "0.3.3"
+    "chafa-wasm": "0.3.4"
   }
 }
